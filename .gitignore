@@ -1,0 +1,8 @@
+.venv/
+out/
+wandb/
+__pycache__/
+*.safetensors
+*.bin
+data/raw/
+.env
